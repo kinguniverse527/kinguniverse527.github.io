@@ -3,6 +3,7 @@ title: "My English Practice · Thinking in English"
 date: 2026-12-26 18:10:00 +0800
 description: "A conversation about finishing university, speaking English, and making my own choices."
 slug: thinking-in-english
+published: false
 ---
 
 I’m in my final year of university, and I’m about to finish my degree. Today I talked to an assistant professor. He suggested that I try to think directly in English instead of translating from Chinese first.
